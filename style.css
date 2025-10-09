@@ -1,8 +1,41 @@
-h1 {
-    color: rgb(159, 253, 167)
-}
-h2 {color: rgb(244, 192, 231)
-}
-p {color: rgb(137, 235, 213)
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    max-width: 600px;
 }
 
+#bilde {
+    text-align: center;
+
+}
+
+.midtstill {
+    text-align: center;
+}
+
+
+#google {
+    font-size: 20px;
+    color: red;
+    margin-right: 20px;
+}
+
+.klasse {
+    margin-left: 164px;
+     }
+
+#network {
+     background-color: rgb(239, 240, 174);
+    max-width: 300px;
+     font-size: 20px
+     
+}
+
+#lauren {
+    font-size: 25px;
+    margin-left: 165px;
+}
+
+#privacy {
+    margin-left: 174px;
+    font-size: 25px
+}
